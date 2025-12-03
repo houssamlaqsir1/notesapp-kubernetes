@@ -70,7 +70,7 @@ minikube tunnel    # Laissez cette commande active
 Puis accédez à l'application depuis votre navigateur Windows :
 
 **http://notes.<IP_AFFICHEE>.nip.io**  
-(Exemple : http://notes.192.168.10.15.nip.io)
+(Exemple : http://notes.192.168.10.9.nip.io)
 
 
 ## Test local rapide
